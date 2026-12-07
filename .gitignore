@@ -1,0 +1,34 @@
+# Compiled Java files
+bin/
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Eclipse workspace and IDE files
+.metadata/
+.settings/
+.classpath
+.project
+
+# IntelliJ IDEA / VS Code
+.idea/
+*.iml
+.vscode/
+
+# SQLite database and local CLI binaries
+*.db
+*.sqlite
+*.sqlite3
+*.exe
+
+# Logs and JVM crash files
+*.log
+hs_err_pid*
+replay_pid*
+
+# OS generated files
+.DS_Store
+Thumbs.db
